@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <h3 class="logo">Portfolio</h3>
+      <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+      <img src="./assets/pp-kanz.jpg" alt="profile" />
+      <h1>Hi, I'm <span id="typing-name"></span></h1>
+      <p>Front-End Developer | Student</p>
+      <button class="btn" onclick="scrollToProject()">Explore</button>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Saya fokus belajar web development dan membuat project modern dengan
+        desain menarik.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>WordPress</span>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project">
+      <h2>Projects</h2>
+
+      <div class="grid">
+        <div class="card">
+          <img src="./assets/web-portfolio.jpg" />
+          <h3>Website Portfolio</h3>
+          <p class="desc">
+            Website portfolio modern dengan animasi keren
+            <br />
+            <a href="#" target="_blank">View More →</a>
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="./assets/web-jadwal-sholat.jpg" />
+          <h3>Website Jadwal Sholat</h3>
+          <p class="desc">
+            Website untuk menampilkan jadwal sholat berbasis API
+            <br />
+            <a href="https://kanzzx.github.io/JadwalSholat/" target="_blank">
+              View More →
+            </a>
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="./assets/web-katalog-mobil.jpg" />
+          <h3>Website Katalog Mobil</h3>
+          <p class="desc">
+            Website untuk memperjualbelikan mobil secara online
+            <br />
+            <a href="https://kanzzx.github.io/Katalog-Mobil1/" target="_blank"
+              >View More →</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>kanz.fnaafi@gmail.com</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Kanz</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
